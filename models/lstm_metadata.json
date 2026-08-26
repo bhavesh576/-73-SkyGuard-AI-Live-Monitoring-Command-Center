@@ -1,0 +1,35 @@
+{
+  "input_features": [
+    "temperature_climatology_z",
+    "pressure_climatology_z",
+    "humidity_climatology_z",
+    "temperature_delta_1h",
+    "pressure_delta_1h",
+    "humidity_delta_1h",
+    "dew_point_depression"
+  ],
+  "sequence_length": 24,
+  "hidden_size": 12,
+  "normalization_mean": [
+    -0.05719882249832153,
+    -0.18195639550685883,
+    0.03483448922634125,
+    -0.05792251601815224,
+    0.00835820846259594,
+    -0.05891590565443039,
+    8.041630744934082
+  ],
+  "normalization_std": [
+    1.1008397340774536,
+    1.215078592300415,
+    1.1636054515838623,
+    1.5547646284103394,
+    0.5312617421150208,
+    3.259387493133545,
+    3.9950358867645264
+  ],
+  "error_quantiles": {
+    "q94": 0.6091034412384033,
+    "q999": 1.2428624629974365
+  }
+}

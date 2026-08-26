@@ -1,0 +1,29 @@
+{
+  "format": "ONNX opset 17 + INT8 dynamically quantized TorchScript/ONNX",
+  "input_shape": [
+    1,
+    24,
+    7
+  ],
+  "parameter_count": 2347,
+  "estimated_macs_per_inference": 51552,
+  "fp32_onnx_size_kb": 14.21,
+  "int8_model_size_kb": 11.63,
+  "size_reduction_percent": 18.14,
+  "desktop_pytorch_fp32_latency_ms": 0.2971,
+  "desktop_pytorch_int8_latency_ms": 0.9727,
+  "desktop_onnxruntime_latency_ms": 0.0483,
+  "esp32_s3_estimated_latency_ms": 6.444,
+  "esp32_s3_estimated_active_power_mw": 264.0,
+  "esp32_s3_estimated_energy_per_inference_mj": 1.701,
+  "esp32_s3_hourly_sampling_average_compute_power_mw": 0.000473,
+  "esp32_constraints": {
+    "target": "ESP32-S3, 240 MHz, >=512 KB SRAM (PSRAM recommended)",
+    "flash_fit": true,
+    "ram_plan": "24x7 int8 ring buffer (168 B) + recurrent state + tensor arena; keep full sklearn ensemble in gateway/cloud",
+    "runtime_path": "Convert ONNX ops to TensorFlow Lite Micro/ESP-DL kernels for firmware; ONNX is the checked interchange artifact"
+  },
+  "quantization_note": "INT8 ONNX dynamic weight quantization completed",
+  "benchmark_note": "Desktop latency measured in this run; ESP32 latency/power are engineering estimates and require board validation.",
+  "root_cause_onnx": "Exported (1000.4 KB)"
+}

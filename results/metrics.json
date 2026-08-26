@@ -1,0 +1,307 @@
+{
+  "run": {
+    "timestamp_utc": "2026-08-26T14:19:50.075563+00:00",
+    "seed": 42,
+    "city": "Pune, Maharashtra",
+    "rows": 8760,
+    "normal_rows": 7230,
+    "anomaly_rows": 1530,
+    "anomaly_distribution": {
+      "NORMAL": 7230,
+      "DRIFT": 873,
+      "FROZEN_SENSOR": 248,
+      "NOISE": 215,
+      "COMM_ERROR": 114,
+      "PHYSICS_VIOLATION": 59,
+      "SPIKE": 21
+    },
+    "python": "3.13.14",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.41",
+    "total_runtime_seconds": 21.143
+  },
+  "protocol": {
+    "train_rows": 4818,
+    "clean_training_rows": 4389,
+    "validation_rows": 1314,
+    "test_rows": 2628,
+    "data_leakage_control": "unsupervised layers trained only on normal rows in first 55%; threshold fixed on next 15%; metrics on untouched final 30%"
+  },
+  "detection": {
+    "threshold": 24.0,
+    "threshold_selection": "maximum F1 subject to >=99% recall on validation split only",
+    "validation_at_selected_threshold": {
+      "rows": 1314,
+      "anomaly_rows": 385,
+      "precision": 0.8179871520342612,
+      "recall": 0.9922077922077922,
+      "f1": 0.8967136150234741,
+      "roc_auc": 0.9900018173430444,
+      "pr_auc": 0.967044181260999,
+      "accuracy": 0.9330289193302892,
+      "balanced_accuracy": 0.9503557798498595,
+      "false_alarm_rate": 0.09149623250807319,
+      "confusion_matrix": [
+        [
+          844,
+          85
+        ],
+        [
+          3,
+          382
+        ]
+      ],
+      "tn": 844,
+      "fp": 85,
+      "fn": 3,
+      "tp": 382
+    },
+    "test": {
+      "rows": 2628,
+      "anomaly_rows": 716,
+      "precision": 0.9303977272727273,
+      "recall": 0.914804469273743,
+      "f1": 0.9225352112676056,
+      "roc_auc": 0.9735834833220354,
+      "pr_auc": 0.9393394052816465,
+      "accuracy": 0.9581430745814308,
+      "balanced_accuracy": 0.9445884271054907,
+      "false_alarm_rate": 0.025627615062761507,
+      "confusion_matrix": [
+        [
+          1863,
+          49
+        ],
+        [
+          61,
+          655
+        ]
+      ],
+      "tn": 1863,
+      "fp": 49,
+      "fn": 61,
+      "tp": 655
+    },
+    "full_year": {
+      "rows": 8760,
+      "anomaly_rows": 1530,
+      "precision": 0.8768028846153846,
+      "recall": 0.9535947712418301,
+      "f1": 0.9135879774577332,
+      "roc_auc": 0.98568754011517,
+      "pr_auc": 0.9483783076937813,
+      "accuracy": 0.9684931506849315,
+      "balanced_accuracy": 0.962620345510265,
+      "false_alarm_rate": 0.028354080221300138,
+      "confusion_matrix": [
+        [
+          7025,
+          205
+        ],
+        [
+          71,
+          1459
+        ]
+      ],
+      "tn": 7025,
+      "fp": 205,
+      "fn": 71,
+      "tp": 1459
+    },
+    "test_layer_roc_auc": {
+      "physics": 0.6842019529697763,
+      "statistical": 0.8920548841775555,
+      "isolation_forest_plus_ocsvm": 0.924537177719081,
+      "lstm_autoencoder": 0.9334550530609382,
+      "weighted_ensemble": 0.9735834833220354
+    },
+    "weights": {
+      "physics": 0.3,
+      "statistical": 0.22,
+      "ml": 0.23,
+      "deep_learning": 0.25
+    }
+  },
+  "lstm_training": {
+    "epochs": 10,
+    "final_loss": 0.44144216623578175,
+    "best_loss": 0.44144216623578175,
+    "train_sequences": 3788,
+    "training_seconds": 1.9988489130000744
+  },
+  "root_cause": {
+    "accuracy": 0.9975845410628019,
+    "macro_f1": 0.998198363820204,
+    "classification_report": {
+      "SPIKE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "FROZEN_SENSOR": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 67.0
+      },
+      "DRIFT": {
+        "precision": 0.9957805907172996,
+        "recall": 1.0,
+        "f1-score": 0.9978858350951374,
+        "support": 236.0
+      },
+      "COMM_ERROR": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 31.0
+      },
+      "PHYSICS_VIOLATION": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      },
+      "NOISE": {
+        "precision": 1.0,
+        "recall": 0.9827586206896551,
+        "f1-score": 0.991304347826087,
+        "support": 58.0
+      },
+      "accuracy": 0.9975845410628019,
+      "macro avg": {
+        "precision": 0.99929676511955,
+        "recall": 0.9971264367816092,
+        "f1-score": 0.998198363820204,
+        "support": 414.0
+      },
+      "weighted avg": {
+        "precision": 0.9975947328726635,
+        "recall": 0.9975845410628019,
+        "f1-score": 0.9975765924066801,
+        "support": 414.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        67,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        236,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        57
+      ]
+    ],
+    "labels": [
+      "SPIKE",
+      "FROZEN_SENSOR",
+      "DRIFT",
+      "COMM_ERROR",
+      "PHYSICS_VIOLATION",
+      "NOISE"
+    ],
+    "train_rows": 1116,
+    "test_rows": 414
+  },
+  "sensor_health": [
+    {
+      "sensor": "temperature",
+      "current_health_score": 91.73,
+      "health_trend_points_per_day": 0.2918,
+      "current_abs_error_residual": 1.1349,
+      "residual_trend_units_per_day": 0.06956,
+      "residual_maintenance_threshold": 4.9061,
+      "days_until_maintenance": 54.2,
+      "status": "WATCH"
+    },
+    {
+      "sensor": "pressure",
+      "current_health_score": 92.93,
+      "health_trend_points_per_day": 0.1576,
+      "current_abs_error_residual": 0.3537,
+      "residual_trend_units_per_day": -0.04791,
+      "residual_maintenance_threshold": 3.773,
+      "days_until_maintenance": NaN,
+      "status": "HEALTHY / NO DEGRADATION"
+    },
+    {
+      "sensor": "humidity",
+      "current_health_score": 91.93,
+      "health_trend_points_per_day": 0.0304,
+      "current_abs_error_residual": 1.5084,
+      "residual_trend_units_per_day": -0.00756,
+      "residual_maintenance_threshold": 14.8622,
+      "days_until_maintenance": NaN,
+      "status": "HEALTHY / NO DEGRADATION"
+    }
+  ],
+  "edge": {
+    "format": "ONNX opset 17 + INT8 dynamically quantized TorchScript/ONNX",
+    "input_shape": [
+      1,
+      24,
+      7
+    ],
+    "parameter_count": 2347,
+    "estimated_macs_per_inference": 51552,
+    "fp32_onnx_size_kb": 14.21,
+    "int8_model_size_kb": 11.63,
+    "size_reduction_percent": 18.14,
+    "desktop_pytorch_fp32_latency_ms": 0.2971,
+    "desktop_pytorch_int8_latency_ms": 0.9727,
+    "desktop_onnxruntime_latency_ms": 0.0483,
+    "esp32_s3_estimated_latency_ms": 6.444,
+    "esp32_s3_estimated_active_power_mw": 264.0,
+    "esp32_s3_estimated_energy_per_inference_mj": 1.701,
+    "esp32_s3_hourly_sampling_average_compute_power_mw": 0.000473,
+    "esp32_constraints": {
+      "target": "ESP32-S3, 240 MHz, >=512 KB SRAM (PSRAM recommended)",
+      "flash_fit": true,
+      "ram_plan": "24x7 int8 ring buffer (168 B) + recurrent state + tensor arena; keep full sklearn ensemble in gateway/cloud",
+      "runtime_path": "Convert ONNX ops to TensorFlow Lite Micro/ESP-DL kernels for firmware; ONNX is the checked interchange artifact"
+    },
+    "quantization_note": "INT8 ONNX dynamic weight quantization completed",
+    "benchmark_note": "Desktop latency measured in this run; ESP32 latency/power are engineering estimates and require board validation.",
+    "root_cause_onnx": "Exported (1000.4 KB)"
+  }
+}

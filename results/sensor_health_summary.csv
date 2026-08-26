@@ -1,0 +1,4 @@
+sensor,current_health_score,health_trend_points_per_day,current_abs_error_residual,residual_trend_units_per_day,residual_maintenance_threshold,days_until_maintenance,status
+temperature,91.73,0.2918,1.1349,0.06956,4.9061,54.2,WATCH
+pressure,92.93,0.1576,0.3537,-0.04791,3.773,,HEALTHY / NO DEGRADATION
+humidity,91.93,0.0304,1.5084,-0.00756,14.8622,,HEALTHY / NO DEGRADATION

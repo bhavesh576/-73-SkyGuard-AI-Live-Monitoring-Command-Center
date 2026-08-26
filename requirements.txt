@@ -1,0 +1,29 @@
+# SkyGuard AI — reproducible runtime (tested on Python 3.13.14; Python 3.11+)
+
+# Data and numerical stack
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==25.0.1
+scipy==1.17.1
+scikit-learn==1.6.1
+joblib==1.5.3
+
+# Existing ML, explainability and edge artifacts
+torch==2.8.0
+shap==0.48.0
+onnx==1.19.0
+onnxruntime==1.22.1
+skl2onnx==1.19.1
+
+# Interactive command-centre dashboard
+# Streamlit 1.49 provides fragments, row selection, toast notifications and gauges;
+# no streamlit-extras dependency is needed.
+streamlit==1.49.1
+plotly==6.0.1
+
+# Static report generation retained for the backend pipeline
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# Verification
+pytest>=8.3,<9

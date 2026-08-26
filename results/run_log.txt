@@ -1,0 +1,46 @@
+[1/9] Generating 8,760 labelled Pune AWS records ...
+[2/9] Fitting physics/statistical/ML layers on 4,389 clean rows ...
+[3/9] Training compact LSTM sequence autoencoder ...
+[4/9] Validation threshold selected: 24.00/100; evaluating locked test split ...
+[5/9] Training/evaluating Random Forest root-cause classifier ...
+[6/9] Computing health forecasts and Kalman/interpolation corrections ...
+[7/9] Exporting and benchmarking ONNX/INT8 edge bundle ...
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+[8/9] Rendering evaluation, explainability, health and imputation plots ...
+/home/user/SkyGuard-AI/skyguard/visualization.py:75: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  ax.set_xticklabels(["Physics", "Statistical", "IF + OCSVM", "LSTM AE", "Weighted ensemble"])
+[9/9] COMPLETE
+{
+  "test_metrics": {
+    "rows": 2628,
+    "anomaly_rows": 716,
+    "precision": 0.9303977272727273,
+    "recall": 0.914804469273743,
+    "f1": 0.9225352112676056,
+    "roc_auc": 0.9735834833220354,
+    "pr_auc": 0.9393394052816465,
+    "accuracy": 0.9581430745814308,
+    "balanced_accuracy": 0.9445884271054907,
+    "false_alarm_rate": 0.025627615062761507,
+    "confusion_matrix": [
+      [
+        1863,
+        49
+      ],
+      [
+        61,
+        655
+      ]
+    ],
+    "tn": 1863,
+    "fp": 49,
+    "fn": 61,
+    "tp": 655
+  },
+  "root_cause_accuracy": 0.9975845410628019,
+  "root_cause_macro_f1": 0.998198363820204,
+  "threshold": 24.0,
+  "alerts": 1664,
+  "report": "/home/user/SkyGuard-AI/results/skyguard_report.html",
+  "runtime_seconds": 21.143
+}
