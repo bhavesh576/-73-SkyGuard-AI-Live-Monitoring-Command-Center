@@ -6,6 +6,63 @@ https://bhavesh576-skyguard-ai-live-monitoring-command-cente-app-ncxs6x.streamli
 
 SkyGuard AI accepts exactly three measured inputs—**temperature (°C), atmospheric pressure (hPa), and relative humidity (%)**—and turns them into a 0–100 anomaly score, fault class, SHAP explanation, corrected value, and predictive-maintenance signal.
 
+
+## Project Preview
+
+Here are some screenshots showcasing the SkyGuard AI platform and its major modules.
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="img1.png" width="100%">
+      <br>
+      <b>Live Monitoring Command Center</b>
+    </td>
+    <td align="center">
+      <img src="img2.png" width="100%">
+      <br>
+      <b>Anomaly Investigation</b>
+    </td>
+    <td align="center">
+      <img src="img3.png" width="100%">
+      <br>
+      <b>Sensor Health</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="img4.png" width="100%">
+      <br>
+      <b>Model Performance</b>
+    </td>
+    <td align="center">
+      <img src="img5.png" width="100%">
+      <br>
+      <b>Model Ablation & Ensemble Analysis</b>
+    </td>
+    <td align="center">
+      <img src="img6.png" width="100%">
+      <br>
+      <b>Edge Deployment</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="img7.png" width="100%">
+      <br>
+      <b>Root Cause Classification</b>
+    </td>
+    <td align="center">
+      <img src="img8.png" width="100%">
+      <br>
+      <b>Explainable AI & SHAP Analysis</b>
+    </td>
+    <td></td>
+  </tr>
+</table>
+
+
+
 > **Executed prototype, not a mock-up:** the repository includes the generated 8,760-row dataset, fitted models, ONNX/INT8 exports, all predictions, plots, a static report, and the run log from seed 42.
 
 ## Executed results
