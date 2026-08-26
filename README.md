@@ -2,6 +2,7 @@
 
 **Intelligent Real-Time Anomaly Detection for Automatic Weather Station (AWS) sensors**  
 Smart India Hackathon prototype · Ministry of Earth Sciences / India Meteorological Department
+https://bhavesh576-skyguard-ai-live-monitoring-command-cente-app-ncxs6x.streamlit.app/
 
 SkyGuard AI accepts exactly three measured inputs—**temperature (°C), atmospheric pressure (hPa), and relative humidity (%)**—and turns them into a 0–100 anomaly score, fault class, SHAP explanation, corrected value, and predictive-maintenance signal.
 
